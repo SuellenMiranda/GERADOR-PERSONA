@@ -1,0 +1,27 @@
+[
+	{
+		"nome": "Yuri Henrique Santos",
+		"idade": 35,
+		"cpf": "994.092.822-09",
+		"rg": "30.672.261-6",
+		"data_nasc": "26/06/1991",
+		"sexo": "Masculino",
+		"signo": "Câncer",
+		"mae": "Julia Luzia Lúcia",
+		"pai": "Samuel Diego Renan Santos",
+		"email": "yuri_henrique_santos@etirama.com.br",
+		"senha": "fwiEutd1Cq",
+		"cep": "68908-400",
+		"endereco": "Avenida João Falconery de Sena",
+		"numero": 809,
+		"bairro": "São Lázaro",
+		"cidade": "Macapá",
+		"estado": "AP",
+		"telefone_fixo": "(96) 2960-1747",
+		"celular": "(96) 99741-1692",
+		"altura": "1,86",
+		"peso": 101,
+		"tipo_sanguineo": "O+",
+		"cor": "roxo"
+	}
+]
